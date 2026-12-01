@@ -1,0 +1,61 @@
+     A*%%TS  SD  19990222  113536  RUNKOWSK    REL-V3R7M0  5716-PW1
+     A*%%EC
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      INDARA
+     A          R SCRN01                    SFL
+     A*%%TS  SD  19990222  113536  RUNKOWSK    REL-V3R7M0  5716-PW1
+     A                                      TEXT('Subfile')
+     A            FDCNMB    R        O 11 19REFFLD(CSTSHP/FDCNMB RUNKOW/FDCSTBV-
+     A                                      1)
+     A            FDCUSN    R        O 11  4REFFLD(CSTSHP/FDCUSN RUNKOW/FDCSTBV-
+     A                                      1)
+     A          R SCRN02                    SFLCTL(SCRN01)
+     A*%%TS  SD  19990222  113536  RUNKOWSK    REL-V3R7M0  5716-PW1
+     A                                      SFLSIZ(0013)
+     A                                      SFLPAG(0012)
+     A                                      TEXT('Subfile Control Record')
+     A                                      CF03(03 'END PROGRAM')
+     A                                      ROLLUP
+     A  99                                  MSGALARM
+     A                                      OVERLAY
+     A  42                                  SFLDSP
+     A N50                                  SFLDSPCTL
+     A  50                                  SFLCLR
+     A  42                                  SFLEND(*MORE)
+     A                                  2  2DATE
+     A                                      EDTCDE(Y)
+     A                                      COLOR(BLU)
+     A                                  3  2TIME
+     A                                      COLOR(BLU)
+     A                                  2 12USER
+     A                                      COLOR(BLU)
+     A                                  3 12SYSNAME
+     A                                      COLOR(BLU)
+     A                                  3 37'Customer By Item Inquiry'
+     A                                      COLOR(WHT)
+     A                                  5  9'Item Number'
+     A                                  5 50'U.P.C.'
+     A            FIITMN    R        B  6 11REFFLD(FITMACJ/FIITMN RUNKOW/FIITMA-
+     A                                      V1)
+     A                                      DSPATR(HI)
+     A                                      CHECK(RB)
+     A                                      COLOR(WHT)
+     A  99                                  ERRMSG('INVALID ITEM NUMBER')
+     A            FIPCKI    R        O  6 29REFFLD(FITMACJ/FIPCKI RUNKOW/FIITMA-
+     A                                      V1)
+     A                                      EDTCDE(Z)
+     A            FIUPCN    R        O  6 50REFFLD(FITMACJ/FIUPCN RUNKOW/FIITMA-
+     A                                      V1)
+     A            FIIDE1    R        O  7 29REFFLD(FITMACJ/FIIDE1 RUNKOW/FIITMA-
+     A                                      V1)
+     A            FISZE1    R        O  6 39REFFLD(FITMACJ/FISZE1 RUNKOW/FIITMA-
+     A                                      V1)
+     A                                  5 29'Pack'
+     A                                  5 39'Size'
+     A                                  7 21'Desc:'
+     A                                  9  6'Acct #'
+     A                                  9 21'Customer Name'
+     A                                  4 12'WES043'
+     A                                      COLOR(BLU)
+     A                                  3 71'F3-Exit'
+     A                                      COLOR(RED)

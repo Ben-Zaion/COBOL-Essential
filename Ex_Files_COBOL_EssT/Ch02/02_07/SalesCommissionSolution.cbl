@@ -45,7 +45,7 @@
         WORKING-STORAGE SECTION.
         01  WS-FIELDS.
             05 WS-TOTAL-SALES      PIC 9(10) COMP-3 VALUE ZEROES.
-            05 WS-COMMISSION-RATE  PIC V99   VALUE .05.
+            05 WS-COMMISSION-RATE  PIC V99   VALUE 05.
             05 WS-COMMISSION-AMT   PIC 9(8)  COMP-3.
             05 WS-TOTAL-COMMISSION PIC 9(10) COMP-3.
 
@@ -121,7 +121,7 @@
             05 FILLER              PIC X(1)  VALUE SPACES.
             05 COMM-LASTNAME       PIC X(15).
             05 FILLER              PIC X(3)  VALUE SPACES.
-            05 COMM-RATE           PIC .99.
+            05 COMM-RATE           PIC 99.
             05 FILLER              PIC X     VALUE '%'.
             05 FILLER              PIC X(13) VALUE SPACES.
             05 COMM-AMOUNT         PIC $$,$$$,$$$.
